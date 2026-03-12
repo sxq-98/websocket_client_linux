@@ -1,0 +1,30 @@
+# build 目录
+build/
+out/
+
+# 编译生成文件
+*.o
+*.a
+*.so
+*.elf
+*.bin
+*.hex
+*.map
+
+# 临时文件
+*.log
+*.tmp
+*.swp
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# IDE
+.vscode/
+.idea/
+
+# 系统文件
+.DS_Store
